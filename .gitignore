@@ -21,3 +21,5 @@ uploads/
 excel_outputs/
 *.xlsx
 *.pdf
+nutrigenetics-sa.json
+*.json
