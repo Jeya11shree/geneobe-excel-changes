@@ -1,5 +1,6 @@
 # Secrets
 .env
+nutrigenetics-sa.json
 
 # VS Code
 .vscode/
