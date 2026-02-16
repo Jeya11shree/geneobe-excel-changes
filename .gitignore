@@ -4,15 +4,19 @@
 # VS Code
 .vscode/
 
-# Models (LLM files)
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# LLM model files
 models/*.gguf
 
-# Uploaded files
+# Generated / uploaded files
 uploads/
 excel_outputs/
 *.xlsx
 *.pdf
-
-# Python
-__pycache__/
-*.pyc
