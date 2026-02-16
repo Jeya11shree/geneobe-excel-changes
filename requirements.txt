@@ -1,0 +1,9 @@
+Flask==2.3.2
+PyMuPDF==1.23.8
+pandas==2.0.3
+openpyxl==3.1.2
+sqlalchemy==2.0.20
+psycopg2-binary==2.9.11
+python-dotenv==1.0.0
+pydantic==2.3.0
+requests==2.31.0
